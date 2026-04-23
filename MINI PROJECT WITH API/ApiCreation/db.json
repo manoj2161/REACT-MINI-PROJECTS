@@ -1,0 +1,13 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "rollno": "H230960",
+      "name": "DEVENDRA RATHOR",
+      "email": "dev@gmail.com",
+      "Class": "BCA",
+      "phone": 248573139
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

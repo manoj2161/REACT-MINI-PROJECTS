@@ -1,12 +1,76 @@
 {
   "students": [
     {
-      "id": 1,
+      "id": "1",
       "rollno": "H230960",
-      "name": "DEVENDRA RATHOR",
+      "name": "DEVENDRA",
       "email": "dev@gmail.com",
       "Class": "BCA",
       "phone": 248573139
+    },
+    {
+      "id": "2",
+      "rollno": "H230636",
+      "name": "Ashutosh",
+      "email": "ashu@gmail.com",
+      "Class": "BCA",
+      "phone": 2345678
+    },
+    {
+      "id": "4",
+      "rollno": "H230357",
+      "name": "Ankit",
+      "email": "anku@gmail.com",
+      "Class": "BCA",
+      "phone": 1234567890
+    },
+    {
+      "id": "5",
+      "rollno": "h230556",
+      "name": "Anshu",
+      "email": "anshu@gmail.com",
+      "Class": "BSC",
+      "phone": 2345678
+    },
+    {
+      "rollno": "h230666",
+      "name": "Karan",
+      "email": "karan@gmail.com",
+      "Class": "BCA",
+      "phone": 2345678,
+      "id": "6"
+    },
+    {
+      "id": "7",
+      "rollno": "H23007",
+      "name": "Sahil",
+      "email": "sahil@gmail.com",
+      "Class": "BSCIT",
+      "phone": 12345678
+    },
+    {
+      "id": "8",
+      "rollno": "h230146",
+      "name": "Riya",
+      "email": "riya@gmail.com",
+      "Class": "MCA",
+      "phone": 1234567890
+    },
+    {
+      "id": "Vw2HcgZrjZE",
+      "rollno": "h234589",
+      "name": "Tanu",
+      "email": "tanu@gmail.com",
+      "Class": "BCA",
+      "phone": 1234567890
+    },
+    {
+      "id": "k755awOdo_8",
+      "rollno": "H230736",
+      "name": "Akshay Rawat",
+      "email": "akshay@gmail.com",
+      "Class": "BCA",
+      "phone": 12345678
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
